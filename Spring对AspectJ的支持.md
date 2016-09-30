@@ -15,7 +15,9 @@ public class AppConfig{
 <p>xml配置文件的方式
  <aop:aspectj-autoproxy>
 </p>
+<p>
 aspect
 @AspectJ切面使用@Aspect注解配置,拥有@AspectJ的任何bean将被Spring自动识别并应用
 用@AspectJ注解的类可以有方法和字段，他们也可能包含切入点(pointcut)
 通知（Advice）和引入(introduction)声明。
+</p>
